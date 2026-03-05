@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Shree Easanamma Gurukulam</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@200;300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-content {
+            text-align: center;
+            padding: 8rem 0;
+        }
+
+        .contact-info {
+            font-size: 1.8rem;
+            color: #fff;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            transition: color 0.4s ease;
+            display: block;
+            margin: 4rem 0;
+        }
+
+        .contact-info:hover {
+            color: var(--gold);
+        }
+
+        .contact-warning {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            letter-spacing: 0.2rem;
+            text-transform: uppercase;
+            line-height: 2.5;
+            margin-bottom: 5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cursor-spotlight"></div>
+
+    <nav>
+        <a href="index.html" class="sacred-title gold-text" style="font-size: 1.2rem; text-decoration: none;">🔱
+            Easanamma</a>
+        <div class="nav-links">
+            <a href="vision.html" class="nav-link">Vision</a>
+            <a href="lineage.html" class="nav-link">Lineage</a>
+            <a href="guru.html" class="nav-link">Guru</a>
+            <a href="paths.html" class="nav-link">Paths</a>
+            <a href="offerings.html" class="nav-link">Offerings</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1 data-aos="fade-down" data-aos-duration="2000">📞 Contact.</h1>
+        <p data-aos="fade-up" data-aos-duration="2000" data-aos-delay="500">For Essential Communication Only</p>
+    </header>
+
+    <main class="content-container">
+        <div class="glass-panel" data-aos="fade-up" data-aos-duration="1500">
+            <div class="divider">☉</div>
+
+            <div class="contact-content">
+                <div class="contact-warning" data-aos="fade-up">
+                    <p>This is not a social platform.</p>
+                    <p>This is not a networking space.</p>
+                    <p style="opacity: 0.4;">Correspondence is for necessity only.</p>
+                </div>
+
+                <div class="divider">🔱</div>
+
+                <a href="mailto:presence@easanamma.org" class="contact-info" data-aos="fade-up"
+                    data-aos-delay="500">presence@easanamma.org</a>
+
+                <div class="divider">☉</div>
+
+                <div style="margin-top: 5rem; color: var(--text-dim); font-size: 0.9rem; letter-spacing: 0.1em; text-transform: uppercase;"
+                    data-aos="fade-up" data-aos-delay="800">
+                    <p>Physical residence details are confidential.</p>
+                    <p>Revealed only through invitation.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo sacred-title gold-text">Shree Easanamma Gurukulam</div>
+        <p class="footer-info">A Living Tamil Siddhar Discipline</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+        const spotlight = document.querySelector('.cursor-spotlight');
+        document.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+
+</html>

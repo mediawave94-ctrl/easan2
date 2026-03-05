@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application | Shree Easanamma Gurukulam</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@200;300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto 100px auto;
+            text-align: left;
+        }
+
+        .input-group {
+            margin-bottom: 3rem;
+        }
+
+        .input-group label {
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 1rem 0;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-family: inherit;
+            font-size: 1.1rem;
+            outline: none;
+            transition: all 0.4s ease;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .input-group textarea {
+            height: 150px;
+            resize: none;
+        }
+
+        .input-group p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            margin-top: 1rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cursor-spotlight"></div>
+
+    <nav>
+        <a href="index.html" class="sacred-title gold-text" style="font-size: 1.2rem; text-decoration: none;">🔱
+            Easanamma</a>
+        <div class="nav-links">
+            <a href="vision.html" class="nav-link">Vision</a>
+            <a href="lineage.html" class="nav-link">Lineage</a>
+            <a href="guru.html" class="nav-link">Guru</a>
+            <a href="paths.html" class="nav-link">Paths</a>
+            <a href="offerings.html" class="nav-link">Offerings</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1 data-aos="fade-down" data-aos-duration="2000">🖋 Declaration.</h1>
+        <p data-aos="fade-up" data-aos-duration="2000" data-aos-delay="500">Statement of Readiness</p>
+    </header>
+
+    <main class="content-container">
+        <div class="glass-panel" data-aos="fade-up" data-aos-duration="1500">
+            <div class="divider">☉</div>
+
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <p class="text-dim"
+                    style="font-size: 0.9rem; line-height: 2; letter-spacing: 0.1em; text-transform: uppercase;">
+                    Submission is not registration. <br>It is the first act of responsibility.</p>
+            </div>
+
+            <form class="form-container">
+                <div class="input-group">
+                    <label>The Full Name</label>
+                    <input type="text" placeholder="Declare your identity...">
+                </div>
+
+                <div class="input-group">
+                    <label>Current Location</label>
+                    <input type="text" placeholder="Where you reside currently...">
+                </div>
+
+                <div class="input-group">
+                    <label>Email Contact</label>
+                    <input type="email" placeholder="A channel for response...">
+                </div>
+
+                <div class="input-group">
+                    <label>Why this discipline? Why now?</label>
+                    <textarea placeholder="Speak briefly, speak truthfully..."></textarea>
+                    <p>Be brief. Persuasion is not effective here.</p>
+                </div>
+
+                <div class="input-group">
+                    <label>Statement of Accountability</label>
+                    <input type="text" placeholder="Emergency contact detail...">
+                    <p>Required for responsibility during residence.</p>
+                </div>
+
+                <div style="text-align: center; margin-top: 6rem;">
+                    <button type="submit" class="btn-sacred">Submit Declaration</button>
+                </div>
+            </form>
+
+            <div class="divider">🔱</div>
+
+            <p
+                style="text-align: center; color: rgba(255,255,255,0.25); font-style: italic; font-size: 0.8rem; margin-top: 4rem;">
+                Decisions of the Gurukulam are final. You may be invited, asked to wait, or declined without
+                explanation.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo sacred-title gold-text">Shree Easanamma Gurukulam</div>
+        <p class="footer-info">A Living Tamil Siddhar Discipline</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+        const spotlight = document.querySelector('.cursor-spotlight');
+        document.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Your declaration has been received through the current. If worthiness is felt, you will hear from us.');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Easanamma Gurukulam | Entry</title>
+    <!-- Cinematic Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@200;300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- AOS for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .gateway-container {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at center, rgba(15, 23, 42, 0.5) 0%, rgba(11, 11, 13, 1) 100%);
+        }
+
+        .gateway-card {
+            max-width: 800px;
+            text-align: center;
+            padding: 6rem 4rem;
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(25px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            position: relative;
+        }
+
+        .gateway-card::before,
+        .gateway-card::after {
+            content: '🔱';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--gold);
+            font-size: 1.5rem;
+            opacity: 0.6;
+        }
+
+        .gateway-card::before {
+            top: -1.2rem;
+        }
+
+        .gateway-card::after {
+            bottom: -1.2rem;
+        }
+
+        .gate-title {
+            font-size: clamp(3rem, 10vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 2rem;
+            background: linear-gradient(to bottom, #fff, #D4AF37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gate-desc {
+            font-size: 0.9rem;
+            letter-spacing: 0.5em;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+        }
+
+        .warning-text {
+            padding-top: 1rem;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.95rem;
+            margin-bottom: 4rem;
+            line-height: 2.2;
+        }
+
+        .fade-in {
+            animation: cinematicFade 3s ease-in-out forwards;
+        }
+
+        @keyframes cinematicFade {
+            from {
+                opacity: 0;
+                transform: scale(0.98);
+                filter: blur(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+                filter: blur(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .gateway-card {
+                padding: 4rem 1.5rem;
+                margin: 0 1rem;
+                width: 100%;
+            }
+
+            .gate-title {
+                font-size: 2.5rem;
+            }
+
+            .gate-desc {
+                letter-spacing: 0.3em;
+                font-size: 0.8rem;
+            }
+
+            .warning-text {
+                font-size: 0.85rem;
+                line-height: 1.8;
+                margin-bottom: 2.5rem;
+            }
+
+            .btn-sacred {
+                padding: 1rem 1.5rem;
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-deep overflow-hidden">
+
+    <div class="cursor-spotlight"></div>
+
+    <main class="gateway-container">
+        <div class="gateway-card fade-in">
+            <h6 class="gate-title"> Gateway</h6>
+            <p class="gate-desc">Shree Easanamma Gurukulam</p>
+
+            <!-- <div class="divider">☉</div> -->
+
+            <div class="warning-text">
+                <p>This is not a place for curiosity.</p>
+                <p>If you seek comfort, protection, or validationyou may leave now.</p>
+                <p>If something within you has grown silent but intense</p>
+                <p>And you cannot explain why you are here</p>
+            </div>
+
+            <a href="vision.html" class="btn-sacred">Enter Deeper →</a>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        // Cursor Spotlight Effect
+        const spotlight = document.querySelector('.cursor-spotlight');
+        document.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+
+        // Redirect with a fade-out if needed (custom transition placeholder)
+        document.querySelector('.btn-sacred').addEventListener('click', (e) => {
+            e.preventDefault();
+            const url = e.target.href;
+            document.body.style.transition = 'opacity 1s ease';
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                window.location.href = url;
+            }, 1000);
+        });
+    </script>
+</body>
+
+</html>

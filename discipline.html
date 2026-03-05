@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discipline & Eligibility | Shree Easanamma Gurukulam</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@200;300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .checklist {
+            display: grid;
+            gap: 2rem;
+            margin: 4rem 0;
+            text-align: left;
+        }
+
+        .checklist label {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.02);
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .checklist label:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.02);
+        }
+
+        .checklist input[type="checkbox"] {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 1px solid var(--gold);
+            position: relative;
+            cursor: pointer;
+        }
+
+        .checklist input[type="checkbox"]:checked::after {
+            content: '🔱';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        .checklist span {
+            font-size: 1.1rem;
+            color: var(--text-dim);
+            font-weight: 300;
+        }
+
+        .checklist input[type="checkbox"]:checked+span {
+            color: #fff;
+        }
+
+        #apply-btn {
+            opacity: 0.2;
+            pointer-events: none;
+        }
+
+        #apply-btn.ready {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .eligibility-warning {
+            color: #ff4d4d;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-top: 2rem;
+            display: block;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cursor-spotlight"></div>
+
+    <nav>
+        <a href="index.html" class="sacred-title gold-text" style="font-size: 1.2rem; text-decoration: none;">🔱
+            Easanamma</a>
+        <div class="nav-links">
+            <a href="vision.html" class="nav-link">Vision</a>
+            <a href="lineage.html" class="nav-link">Lineage</a>
+            <a href="guru.html" class="nav-link">Guru</a>
+            <a href="paths.html" class="nav-link">Paths</a>
+            <a href="offerings.html" class="nav-link">Offerings</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1 data-aos="fade-down" data-aos-duration="2000">🔐 Discipline.</h1>
+        <p data-aos="fade-up" data-aos-duration="2000" data-aos-delay="500">Eligibility & Readying</p>
+    </header>
+
+    <main class="content-container">
+        <div class="glass-panel" data-aos="fade-up" data-aos-duration="1500">
+            <div class="divider">☉</div>
+
+            <div style="text-align: center; margin-bottom: 5rem;">
+                <p class="gold-text" style="font-size: 1.2rem; margin-bottom: 2rem; font-weight: 700;">"The gate is
+                    narrow for a reason. <br>Realization requires total responsibility."</p>
+                <div class="text-dim"
+                    style="font-size: 0.9rem; line-height: 2; letter-spacing: 0.1em; text-transform: uppercase;">
+                    <p>Read each statement slowly. <br>Do not respond impulsively.</p>
+                </div>
+            </div>
+
+            <div class="checklist">
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Waking before sunrise</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Food discipline without preference</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Silence without resistance</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Correction without justification</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Physical service participation</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Surrender of mobile devices</span>
+                </label>
+                <label>
+                    <input type="checkbox" class="eligibility-check">
+                    <span>Willingness to be asked to leave at any moment</span>
+                </label>
+            </div>
+
+            <div id="status-container" style="text-align: center; margin-top: 5rem;">
+                <span id="eligibility-warning" class="eligibility-warning">Check all statements to declare your
+                    readiness.</span>
+                <div style="margin-top: 3rem;">
+                    <a id="apply-btn" href="application.html" class="btn-sacred">Request Entry →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo sacred-title gold-text">Shree Easanamma Gurukulam</div>
+        <p class="footer-info">A Living Tamil Siddhar Discipline</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        const spotlight = document.querySelector('.cursor-spotlight');
+        document.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+
+        const checks = document.querySelectorAll('.eligibility-check');
+        const applyBtn = document.getElementById('apply-btn');
+        const warning = document.getElementById('eligibility-warning');
+
+        checks.forEach(check => {
+            check.addEventListener('change', () => {
+                const allChecked = Array.from(checks).every(c => c.checked);
+                if (allChecked) {
+                    applyBtn.classList.add('ready');
+                    warning.classList.add('hidden');
+                } else {
+                    applyBtn.classList.remove('ready');
+                    warning.classList.remove('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

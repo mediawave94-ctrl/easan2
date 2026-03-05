@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision | Shree Easanamma Gurukulam</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@200;300;400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+        /* Internal overrides if necessary, but most should move to styles.css */
+        .vision-desc {
+            font-size: clamp(1.1rem, 4vw, 1.4rem);
+            line-height: 2.2;
+            color: var(--text-light);
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cursor-spotlight"></div>
+
+    <nav>
+        <a href="index.html" class="sacred-title gold-text" style="font-size: 1.2rem; text-decoration: none;">🔱
+            Easanamma</a>
+        <div class="nav-links">
+            <a href="vision.html" class="nav-link active">Vision</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h2 data-aos="fade-down" data-aos-duration="2000">🌕 Vision.</h2>
+        <p data-aos="fade-up" data-aos-duration="200" data-aos-delay="50">Why This Gurukulam Exists</p>
+    </header>
+
+    <br><br>
+    <main class="content-container">
+        <div class="glass-panel" data-aos="fade-up" data-aos-duration="1500">
+
+            <div class="vision-desc" style="text-align: center;">
+                <p>Before religions were structured,</p>
+                <p>Before spirituality became language,</p>
+                <p>Before meditation became technique,</p>
+                <p class="gold-text" style="font-weight: 700;">There existed a direct science of consciousness.</p>
+            </div>
+
+            <div class="divider">🔱</div>
+
+            <p class="text-dim"
+                style="text-align: center; font-size: 0.9rem; margin: 4rem 0; text-transform: uppercase; letter-spacing: 0.2em;">
+                The Tamil Siddhars were not philosophers. <br>They were experimenters. They used:
+            </p>
+
+            <div class="sacred-grid">
+                <div class="sacred-item" data-aos="fade-up">
+                    <p class="gold-text" style="font-size: 0.8rem; margin-bottom: 1rem;">Laboratory</p>
+                    <p class="text-dim" style="font-style: italic;">The body as laboratory</p>
+                </div>
+                <div class="sacred-item" data-aos="fade-up" data-aos-delay="100">
+                    <p class="gold-text" style="font-size: 0.8rem; margin-bottom: 1rem;">Bridge</p>
+                    <p class="text-dim" style="font-style: italic;">The breath as bridge</p>
+                </div>
+                <div class="sacred-item" data-aos="fade-up" data-aos-delay="200">
+                    <p class="gold-text" style="font-size: 0.8rem; margin-bottom: 1rem;">Language</p>
+                    <p class="text-dim" style="font-style: italic;">Silence as language</p>
+                </div>
+                <div class="sacred-item" data-aos="fade-up" data-aos-delay="300">
+                    <p class="gold-text" style="font-size: 0.8rem; margin-bottom: 1rem;">Fire</p>
+                    <p class="text-dim" style="font-style: italic;">The Guru as the fire</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 5rem;">
+                <a href="lineage.html" class="btn-sacred">Trace the Lineage</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-logo sacred-title gold-text">Shree Easanamma Gurukulam</div>
+        <p class="footer-info">A Living Tamil Siddhar Discipline</p>
+        <div class="divider" style="max-width: 200px; margin: 3rem auto;">🔱</div>
+        <p style="opacity: 0.3; font-style: italic; font-size: 0.8rem;">This Gurukulam does not promise enlightenment.
+            It offers correction.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+        const spotlight = document.querySelector('.cursor-spotlight');
+        document.addEventListener('mousemove', (e) => {
+            spotlight.style.left = e.clientX + 'px';
+            spotlight.style.top = e.clientY + 'px';
+        });
+    </script>
+</body>
+
+</html>
